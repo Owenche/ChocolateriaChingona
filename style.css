@@ -1,0 +1,436 @@
+/* ======================
+   ESTILOS GENERALES
+   ====================== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8e7;
+  color: #4b2e05;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ======================
+   HEADER / NAVBAR
+   ====================== */
+header {
+  background-color: #4b2e05;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5em;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.activo {
+  color: #d4af37;
+}
+
+/* ======================
+   HERO
+   ====================== */
+.hero {
+  padding-top: 120px;
+  padding-bottom: 80px;
+  background: linear-gradient(to bottom, #fff8e7, #fbeedb);
+}
+
+.hero-logo {
+  width: 180px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-size: 3em;
+  margin: 20px 0 10px;
+  color: #4b2e05;
+}
+
+.slogan {
+  font-size: 1.2em;
+  color: #7b4b26;
+  margin-bottom: 25px;
+}
+
+.btn-principal {
+  background-color: #d4af37;
+  color: #4b2e05;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-principal:hover {
+  background-color: #b99928;
+}
+
+/* ======================
+   DESTACADOS
+   ====================== */
+.destacados {
+  background-color: #fff3d6;
+  padding: 60px 20px;
+}
+
+.destacados h2 {
+  color: #4b2e05;
+  margin-bottom: 40px;
+}
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-width: 300px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: #4b2e05;
+  margin-top: 10px;
+}
+
+/* ======================
+   CONTACTO
+   ====================== */
+.contacto {
+  background-color: #fff3d6;
+  padding: 50px 20px;
+}
+
+.boton-correo {
+  background-color: #4b2e05;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.boton-correo:hover {
+  background-color: #7b4b26;
+}
+
+/* ======================
+   FOOTER
+   ====================== */
+footer {
+  background-color: #4b2e05;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9em;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* ======================
+   MENU
+   ====================== */
+.menu {
+  padding-top: 120px;
+  background-color: #fff8e7;
+  padding-bottom: 60px;
+}
+
+.menu h1 {
+  font-size: 2.5em;
+  color: #4b2e05;
+  margin-bottom: 10px;
+}
+
+.intro-menu {
+  color: #7b4b26;
+  font-size: 1.1em;
+  margin-bottom: 40px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+  max-width: 800px;
+  background-color: #fff3d6;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  padding: 20px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.menu-item:hover {
+  transform: scale(1.02);
+  background-color: #fbeedb;
+}
+
+.menu-item img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.menu-info {
+  text-align: left;
+}
+
+.menu-info h2 {
+  margin: 0;
+  color: #4b2e05;
+}
+
+.menu-info p {
+  margin-top: 8px;
+  color: #7b4b26;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+/* ======================
+   ENCUÉNTRANOS
+   ====================== */
+.encuentranos {
+  padding-top: 120px;
+  padding-bottom: 60px;
+  background-color: #fff8e7;
+}
+
+.encuentranos h1 {
+  font-size: 2.5em;
+  color: #4b2e05;
+  margin-bottom: 10px;
+}
+
+.intro {
+  color: #7b4b26;
+  font-size: 1.1em;
+  margin-bottom: 40px;
+}
+
+.map-container {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.direccion {
+  background-color: #fff3d6;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.direccion h2 {
+  margin-bottom: 10px;
+  color: #4b2e05;
+}
+
+.direccion p {
+  color: #7b4b26;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* ======================
+   CONÓCENOS
+   ====================== */
+.logo-principal {
+  text-align: center;
+  margin: 120px 0 40px;
+}
+
+.logo-principal .logo {
+  width: 180px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.conocenos {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  padding: 20px;
+}
+
+.conocenos section {
+  margin-bottom: 40px;
+  background-color: #fff3d6;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.conocenos h2 {
+  color: #6b3e26;
+  border-left: 6px solid #bfa06a;
+  padding-left: 10px;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+.conocenos p, .conocenos ul {
+  color: #4a2e1f;
+  line-height: 1.6;
+  font-size: 1.05em;
+}
+
+.conocenos ul {
+  list-style-type: " ";
+  margin-left: 20px;
+}
+
+.contacto-final {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.contacto-btn {
+  display: inline-block;
+  background-color: #bfa06a;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.contacto-btn:hover {
+  background-color: #6b3e26;
+}
+
+/* ======================
+   MEDIA QUERIES - RESPONSIVE
+   ====================== */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 2.5em;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Hero */
+  .hero-logo {
+    width: 120px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  .slogan {
+    font-size: 1em;
+  }
+
+  .btn-principal {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+
+  /* Menu */
+  .menu-item {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-item img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+  }
+
+  .menu-info {
+    text-align: center;
+  }
+
+  .productos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Encuéntranos y Conócenos */
+  .conocenos, .encuentranos {
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .conocenos h2, .encuentranos h1 {
+    font-size: 1.8em;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 0.8em;
+    padding: 10px 0;
+  }
+}
